@@ -4,7 +4,7 @@
   "description": "fake db for heroes",
   "main": "",
   "scripts": {
-    "start": "json-server --watch db.json"
+    "start": "node init && json-server --watch db.json"
   },
   "author": "",
   "license": "ISC",
